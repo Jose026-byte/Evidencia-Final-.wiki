@@ -102,22 +102,6 @@ La aplicación expone un **servicio REST** para consultar el historial de IMC:
     }
 ]
 ```
-
-## Capturas de Pantalla
-### Página de Registro de Usuario
-![Registro de Usuario](docs/screenshots/registro_usuario.png)
-
-### Página de Cálculo de IMC
-![Cálculo IMC](docs/screenshots/calculo_imc.png)
-
-## Contribuciones
-Si deseas contribuir a este proyecto, sigue los siguientes pasos:
-1. **Fork** el repositorio.
-2. Crea una nueva rama: `git checkout -b feature-nueva-funcionalidad`
-3. Realiza tus cambios y confirma los cambios: `git commit -m 'Añadir nueva funcionalidad'`
-4. Sube los cambios a tu fork: `git push origin feature-nueva-funcionalidad`
-5. Abre un **Pull Request** en el repositorio principal.
-
 ## Autores
 - **Jose Francisco Rosas Rodriguez**
 - **Equipo de Desarrollo**
