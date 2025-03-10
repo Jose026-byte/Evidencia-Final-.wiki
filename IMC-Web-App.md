@@ -68,7 +68,7 @@ CREATE TABLE imc_historial (
 ### 4. Despliegue de la Aplicación
 1. Clonar el repositorio:
    ```bash
-   git clone https://github.com/tu_usuario/imc-web-app.git
+   https://github.com/Jose026-byte/Evidencia-Final-.git
    ```
 2. Construir y empaquetar la aplicación con Maven:
    ```bash
